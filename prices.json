@@ -1,4 +1,239 @@
 {
-  "updated": "2026-12-01 10:15 UTC",
-  "items": []
+  "updated": "2026-12-02 17:14 UTC",
+  "items": [
+    {
+      "name": "Woolworths RSPCA Approved Chicken Whole 1.8kg - 2.2kg",
+      "store": "Woolworths",
+      "price": 9.46,
+      "was_price": 9.46,
+      "is_on_special": false,
+      "cup_string": "$4.30 / 1KG",
+      "search_term": "whole chicken"
+    },
+    {
+      "name": "The Bare Bird Free Range Chicken Breast Fillets 600g",
+      "store": "Woolworths",
+      "price": 13.5,
+      "was_price": 13.5,
+      "is_on_special": false,
+      "cup_string": "$22.50 / 1KG",
+      "search_term": "chicken breast"
+    },
+    {
+      "name": "Woolworths Heart Smart Extra Lean Beef Mince 500g",
+      "store": "Woolworths",
+      "price": 10.0,
+      "was_price": 10.0,
+      "is_on_special": false,
+      "cup_string": "$20.00 / 1KG",
+      "search_term": "beef mince"
+    },
+    {
+      "name": "Woolworths Lean Pork Mince 500g",
+      "store": "Woolworths",
+      "price": 7.5,
+      "was_price": 7.5,
+      "is_on_special": false,
+      "cup_string": "$15.00 / 1KG",
+      "search_term": "pork mince"
+    },
+    {
+      "name": "Woolworths Lamb Midloins Chops 6 - 9 Pieces 650g - 1.1kg",
+      "store": "Woolworths",
+      "price": 28.6,
+      "was_price": 37.4,
+      "is_on_special": true,
+      "cup_string": "$26.00 / 1KG",
+      "search_term": "lamb chops"
+    },
+    {
+      "name": "Made With Plants Meat Free Bacon 200g",
+      "store": "Woolworths",
+      "price": 9.5,
+      "was_price": 9.5,
+      "is_on_special": false,
+      "cup_string": "$47.50 / 1KG",
+      "search_term": "bacon"
+    },
+    {
+      "name": "Cavendish Bananas each",
+      "store": "Woolworths",
+      "price": 0.63,
+      "was_price": 0.63,
+      "is_on_special": false,
+      "cup_string": "$0.63 / 1EA",
+      "search_term": "bananas"
+    },
+    {
+      "name": "V8 Healthy Apple Juice 1.25L",
+      "store": "Woolworths",
+      "price": 5.5,
+      "was_price": 5.5,
+      "is_on_special": false,
+      "cup_string": "$4.40 / 1L",
+      "search_term": "apples"
+    },
+    {
+      "name": "MasterFoods Avocado Smash Spice Blend 35g",
+      "store": "Woolworths",
+      "price": 3.5,
+      "was_price": 3.5,
+      "is_on_special": false,
+      "cup_string": "$1.00 / 10G",
+      "search_term": "avocado"
+    },
+    {
+      "name": "Fresh Broccoli each",
+      "store": "Woolworths",
+      "price": 2.61,
+      "was_price": 2.61,
+      "is_on_special": false,
+      "cup_string": "$2.61 / 1EA",
+      "search_term": "broccoli"
+    },
+    {
+      "name": "Birds Eye Deli Seasoned Roast Potatoes Rosemary & Garlic 600g",
+      "store": "Woolworths",
+      "price": 6.4,
+      "was_price": 6.4,
+      "is_on_special": false,
+      "cup_string": "$10.67 / 1KG",
+      "search_term": "potatoes"
+    },
+    {
+      "name": "Truss Tomatoes each",
+      "store": "Woolworths",
+      "price": 1.11,
+      "was_price": 1.11,
+      "is_on_special": false,
+      "cup_string": "$1.11 / 1EA",
+      "search_term": "tomatoes"
+    },
+    {
+      "name": "MasterFoods Onion Powder 44g",
+      "store": "Woolworths",
+      "price": 3.5,
+      "was_price": 3.5,
+      "is_on_special": false,
+      "cup_string": "$0.80 / 10G",
+      "search_term": "onions"
+    },
+    {
+      "name": "Iceberg Lettuce each",
+      "store": "Woolworths",
+      "price": 3.9,
+      "was_price": 3.9,
+      "is_on_special": false,
+      "cup_string": "$3.90 / 1EA",
+      "search_term": "lettuce"
+    },
+    {
+      "name": "La Zuppa Soup Pouch Roasted Pumpkin 400g",
+      "store": "Woolworths",
+      "price": 4.7,
+      "was_price": 4.7,
+      "is_on_special": false,
+      "cup_string": "$1.18 / 100G",
+      "search_term": "pumpkin"
+    },
+    {
+      "name": "Woolworths White Sandwich Bread Loaf 650g",
+      "store": "Woolworths",
+      "price": 2.7,
+      "was_price": 2.7,
+      "is_on_special": false,
+      "cup_string": "$0.42 / 100G",
+      "search_term": "white bread"
+    },
+    {
+      "name": "Woolworths Wholemeal Soft Sandwich Bread 650g",
+      "store": "Woolworths",
+      "price": 3.0,
+      "was_price": 3.0,
+      "is_on_special": false,
+      "cup_string": "$0.46 / 100G",
+      "search_term": "wholemeal bread"
+    },
+    {
+      "name": "Tip Top Raisin Toast Loaf 500g",
+      "store": "Woolworths",
+      "price": 5.9,
+      "was_price": 5.9,
+      "is_on_special": false,
+      "cup_string": "$1.18 / 100G",
+      "search_term": "raisin bread"
+    },
+    {
+      "name": "La Banderita Flour Tortilla 20 pack",
+      "store": "Woolworths",
+      "price": 11.0,
+      "was_price": 11.0,
+      "is_on_special": false,
+      "cup_string": "$1.72 / 100G",
+      "search_term": "tortilla wraps"
+    },
+    {
+      "name": "Woolworths Full Cream Milk 1L",
+      "store": "Woolworths",
+      "price": 1.75,
+      "was_price": 1.75,
+      "is_on_special": false,
+      "cup_string": "$1.75 / 1L",
+      "search_term": "full cream milk 1l"
+    },
+    {
+      "name": "Sunny Queen 12 Pack Extra Large Free Range Eggs 700g",
+      "store": "Woolworths",
+      "price": 9.15,
+      "was_price": 9.15,
+      "is_on_special": false,
+      "cup_string": "$1.31 / 100G",
+      "search_term": "free range eggs"
+    },
+    {
+      "name": "Western Star Spreadable Butter Blend Tub Supersoft 500g",
+      "store": "Woolworths",
+      "price": 7.0,
+      "was_price": 7.9,
+      "is_on_special": true,
+      "cup_string": "$1.40 / 100G",
+      "search_term": "butter"
+    },
+    {
+      "name": "Cottee's Strawberry Jam 375g",
+      "store": "Woolworths",
+      "price": 3.8,
+      "was_price": 3.8,
+      "is_on_special": false,
+      "cup_string": "$1.01 / 100G",
+      "search_term": "jam"
+    },
+    {
+      "name": "Bega Peanut Butter Smooth 470g",
+      "store": "Woolworths",
+      "price": 6.9,
+      "was_price": 6.9,
+      "is_on_special": false,
+      "cup_string": "$1.47 / 100G",
+      "search_term": "peanut butter"
+    },
+    {
+      "name": "Cadbury Milk Chocolate Covered Almonds 250g",
+      "store": "Woolworths",
+      "price": 6.5,
+      "was_price": 10.0,
+      "is_on_special": true,
+      "cup_string": "$2.60 / 100G",
+      "search_term": "nuts"
+    },
+    {
+      "name": "Extra Spearmint Sugar Free Chewing Gum Bottle 64g",
+      "store": "Woolworths",
+      "price": 5.0,
+      "was_price": 5.0,
+      "is_on_special": false,
+      "cup_string": "$7.81 / 100G",
+      "search_term": "chewing gum"
+    }
+  ]
 }

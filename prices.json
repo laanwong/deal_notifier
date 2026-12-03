@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02 17:14 UTC",
+  "updated": "2026-12-03 21:23 UTC",
   "items": [
     {
       "name": "Woolworths RSPCA Approved Chicken Whole 1.8kg - 2.2kg",
@@ -38,10 +38,10 @@
       "search_term": "pork mince"
     },
     {
-      "name": "Woolworths Lamb Midloins Chops 6 - 9 Pieces 650g - 1.1kg",
+      "name": "Woolworths Lamb Midloins Chops 3 - 6 Pieces 450g - 800g",
       "store": "Woolworths",
-      "price": 28.6,
-      "was_price": 37.4,
+      "price": 20.8,
+      "was_price": 27.2,
       "is_on_special": true,
       "cup_string": "$26.00 / 1KG",
       "search_term": "lamb chops"
@@ -58,29 +58,29 @@
     {
       "name": "Cavendish Bananas each",
       "store": "Woolworths",
-      "price": 0.63,
-      "was_price": 0.63,
+      "price": 0.57,
+      "was_price": 0.57,
       "is_on_special": false,
-      "cup_string": "$0.63 / 1EA",
+      "cup_string": "$0.57 / 1EA",
       "search_term": "bananas"
     },
     {
-      "name": "V8 Healthy Apple Juice 1.25L",
+      "name": "Holy Moly Smashed Avocado Dip 57g x 3 pack",
       "store": "Woolworths",
-      "price": 5.5,
-      "was_price": 5.5,
-      "is_on_special": false,
-      "cup_string": "$4.40 / 1L",
-      "search_term": "apples"
+      "price": 5.0,
+      "was_price": 6.0,
+      "is_on_special": true,
+      "cup_string": "$2.92 / 100G",
+      "search_term": "avocado"
     },
     {
-      "name": "MasterFoods Avocado Smash Spice Blend 35g",
+      "name": "Daily Juice Co Pulp Free Orange Fruit Juice 2L",
       "store": "Woolworths",
-      "price": 3.5,
-      "was_price": 3.5,
+      "price": 5.95,
+      "was_price": 5.95,
       "is_on_special": false,
-      "cup_string": "$1.00 / 10G",
-      "search_term": "avocado"
+      "cup_string": "$2.98 / 1L",
+      "search_term": "oranges"
     },
     {
       "name": "Fresh Broccoli each",
@@ -92,6 +92,15 @@
       "search_term": "broccoli"
     },
     {
+      "name": "Woolworths Australian Grown Carrots 1kg",
+      "store": "Woolworths",
+      "price": 2.5,
+      "was_price": 2.5,
+      "is_on_special": false,
+      "cup_string": "$2.50 / 1KG",
+      "search_term": "carrots"
+    },
+    {
       "name": "Birds Eye Deli Seasoned Roast Potatoes Rosemary & Garlic 600g",
       "store": "Woolworths",
       "price": 6.4,
@@ -101,12 +110,12 @@
       "search_term": "potatoes"
     },
     {
-      "name": "Truss Tomatoes each",
+      "name": "Gourmet Tomato each",
       "store": "Woolworths",
-      "price": 1.11,
-      "was_price": 1.11,
+      "price": 0.98,
+      "was_price": 0.98,
       "is_on_special": false,
-      "cup_string": "$1.11 / 1EA",
+      "cup_string": "$0.98 / 1EA",
       "search_term": "tomatoes"
     },
     {
@@ -121,19 +130,19 @@
     {
       "name": "Iceberg Lettuce each",
       "store": "Woolworths",
-      "price": 3.9,
-      "was_price": 3.9,
+      "price": 3.5,
+      "was_price": 3.5,
       "is_on_special": false,
-      "cup_string": "$3.90 / 1EA",
+      "cup_string": "$3.50 / 1EA",
       "search_term": "lettuce"
     },
     {
-      "name": "La Zuppa Soup Pouch Roasted Pumpkin 400g",
+      "name": "Strength Meals Co Roasted Pumpkin & Ginger Soup 400g",
       "store": "Woolworths",
-      "price": 4.7,
-      "was_price": 4.7,
+      "price": 5.5,
+      "was_price": 5.5,
       "is_on_special": false,
-      "cup_string": "$1.18 / 100G",
+      "cup_string": "$1.38 / 100G",
       "search_term": "pumpkin"
     },
     {
@@ -164,12 +173,12 @@
       "search_term": "raisin bread"
     },
     {
-      "name": "La Banderita Flour Tortilla 20 pack",
+      "name": "Simson's Pantry High Protein Low Carb Wraps 5 pack",
       "store": "Woolworths",
-      "price": 11.0,
-      "was_price": 11.0,
+      "price": 5.5,
+      "was_price": 5.5,
       "is_on_special": false,
-      "cup_string": "$1.72 / 100G",
+      "cup_string": "$2.44 / 100G",
       "search_term": "tortilla wraps"
     },
     {

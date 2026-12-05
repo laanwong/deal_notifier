@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-04 10:59 UTC",
+  "updated": "2026-12-05 03:20 UTC",
   "items": [
     {
-      "name": "Steggles Family Roast Whole Chicken 1.8kg - 2.5kg",
+      "name": "Woolworths RSPCA Approved Chicken Whole 1.8kg - 2.2kg",
       "store": "Woolworths",
-      "price": 17.5,
-      "was_price": 17.5,
+      "price": 9.46,
+      "was_price": 9.46,
       "is_on_special": false,
-      "cup_string": "$7.00 / 1KG",
+      "cup_string": "$4.30 / 1KG",
       "search_term": "whole chicken"
     },
     {
@@ -65,12 +65,12 @@
       "search_term": "bananas"
     },
     {
-      "name": "Grove Juice Orange Mango Apple Pineapple Passionfruit 1.5L",
+      "name": "Fresh Pink Lady Apples each",
       "store": "Woolworths",
-      "price": 7.95,
-      "was_price": 7.95,
+      "price": 1.31,
+      "was_price": 1.31,
       "is_on_special": false,
-      "cup_string": "$5.30 / 1L",
+      "cup_string": "$1.31 / 1EA",
       "search_term": "apples"
     },
     {
@@ -121,10 +121,10 @@
     {
       "name": "Gourmet Tomato each",
       "store": "Woolworths",
-      "price": 0.76,
-      "was_price": 0.76,
+      "price": 0.98,
+      "was_price": 0.98,
       "is_on_special": false,
-      "cup_string": "$0.76 / 1EA",
+      "cup_string": "$0.98 / 1EA",
       "search_term": "tomatoes"
     },
     {
@@ -139,10 +139,10 @@
     {
       "name": "Iceberg Lettuce each",
       "store": "Woolworths",
-      "price": 3.9,
-      "was_price": 3.9,
+      "price": 3.0,
+      "was_price": 3.0,
       "is_on_special": false,
-      "cup_string": "$3.90 / 1EA",
+      "cup_string": "$3.00 / 1EA",
       "search_term": "lettuce"
     },
     {
@@ -209,15 +209,6 @@
       "search_term": "free range eggs"
     },
     {
-      "name": "Woolworths Salted Butter 500g",
-      "store": "Woolworths",
-      "price": 7.0,
-      "was_price": 7.0,
-      "is_on_special": false,
-      "cup_string": "$1.40 / 100G",
-      "search_term": "butter"
-    },
-    {
       "name": "The Real Jam Co. Strawberry 500g",
       "store": "Woolworths",
       "price": 3.0,
@@ -245,13 +236,22 @@
       "search_term": "cereal"
     },
     {
-      "name": "Woolworths Cashew & Macadamia Roasted & Salted 400g",
+      "name": "Cadbury Milk Chocolate Covered Almonds 250g",
       "store": "Woolworths",
-      "price": 12.0,
-      "was_price": 12.0,
-      "is_on_special": false,
-      "cup_string": "$30.00 / 1KG",
+      "price": 6.5,
+      "was_price": 10.0,
+      "is_on_special": true,
+      "cup_string": "$2.60 / 100G",
       "search_term": "nuts"
+    },
+    {
+      "name": "Extra Spearmint Sugar Free Chewing Gum Bottle 64g",
+      "store": "Woolworths",
+      "price": 5.0,
+      "was_price": 5.0,
+      "is_on_special": false,
+      "cup_string": "$7.81 / 100G",
+      "search_term": "chewing gum"
     }
   ]
 }

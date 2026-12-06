@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05 03:20 UTC",
+  "updated": "2026-12-06 02:59 UTC",
   "items": [
     {
       "name": "Woolworths RSPCA Approved Chicken Whole 1.8kg - 2.2kg",
@@ -38,10 +38,10 @@
       "search_term": "pork mince"
     },
     {
-      "name": "Woolworths Lamb Midloins Chops 3 - 6 Pieces 450g - 800g",
+      "name": "Woolworths Lamb Midloins Chops 6 - 9 Pieces 650g - 1.1kg",
       "store": "Woolworths",
-      "price": 20.8,
-      "was_price": 27.2,
+      "price": 28.6,
+      "was_price": 37.4,
       "is_on_special": true,
       "cup_string": "$26.00 / 1KG",
       "search_term": "lamb chops"
@@ -130,19 +130,19 @@
     {
       "name": "Onion Brown each",
       "store": "Woolworths",
-      "price": 0.6,
-      "was_price": 0.6,
+      "price": 0.45,
+      "was_price": 0.45,
       "is_on_special": false,
-      "cup_string": "$0.60 / 1EA",
+      "cup_string": "$0.45 / 1EA",
       "search_term": "onions"
     },
     {
       "name": "Iceberg Lettuce each",
       "store": "Woolworths",
-      "price": 3.0,
-      "was_price": 3.0,
+      "price": 3.9,
+      "was_price": 3.9,
       "is_on_special": false,
-      "cup_string": "$3.00 / 1EA",
+      "cup_string": "$3.90 / 1EA",
       "search_term": "lettuce"
     },
     {
@@ -173,12 +173,12 @@
       "search_term": "wholemeal bread"
     },
     {
-      "name": "Tip Top Raisin Toast Loaf 500g",
+      "name": "Mighty Soft Raisin Toast 600g",
       "store": "Woolworths",
-      "price": 5.9,
-      "was_price": 5.9,
-      "is_on_special": false,
-      "cup_string": "$1.18 / 100G",
+      "price": 4.5,
+      "was_price": 7.4,
+      "is_on_special": true,
+      "cup_string": "$0.75 / 100G",
       "search_term": "raisin bread"
     },
     {
@@ -200,13 +200,22 @@
       "search_term": "full cream milk 1l"
     },
     {
-      "name": "Woolworths 12 Pack Extra Large Free Range Eggs 700g",
+      "name": "Sunny Queen 12 Pack Extra Large Free Range Eggs 700g",
       "store": "Woolworths",
-      "price": 6.7,
-      "was_price": 6.7,
+      "price": 9.15,
+      "was_price": 9.15,
       "is_on_special": false,
-      "cup_string": "$0.96 / 100G",
+      "cup_string": "$1.31 / 100G",
       "search_term": "free range eggs"
+    },
+    {
+      "name": "Woolworths Salted Butter 500g",
+      "store": "Woolworths",
+      "price": 7.0,
+      "was_price": 7.0,
+      "is_on_special": false,
+      "cup_string": "$1.40 / 100G",
+      "search_term": "butter"
     },
     {
       "name": "The Real Jam Co. Strawberry 500g",
@@ -236,12 +245,12 @@
       "search_term": "cereal"
     },
     {
-      "name": "Cadbury Milk Chocolate Covered Almonds 250g",
+      "name": "Woolworths Cashew & Macadamia Roasted & Salted 400g",
       "store": "Woolworths",
-      "price": 6.5,
-      "was_price": 10.0,
-      "is_on_special": true,
-      "cup_string": "$2.60 / 100G",
+      "price": 12.0,
+      "was_price": 12.0,
+      "is_on_special": false,
+      "cup_string": "$30.00 / 1KG",
       "search_term": "nuts"
     },
     {

@@ -1,24 +1,6 @@
 {
-  "updated": "2026-12-06 02:59 UTC",
+  "updated": "2026-12-07 03:07 UTC",
   "items": [
-    {
-      "name": "Woolworths RSPCA Approved Chicken Whole 1.8kg - 2.2kg",
-      "store": "Woolworths",
-      "price": 9.46,
-      "was_price": 9.46,
-      "is_on_special": false,
-      "cup_string": "$4.30 / 1KG",
-      "search_term": "whole chicken"
-    },
-    {
-      "name": "Woolworths RSPCA Approved Chicken Breast Fillet per 350g",
-      "store": "Woolworths",
-      "price": 9.5,
-      "was_price": 12.0,
-      "is_on_special": true,
-      "cup_string": "$9.50 / 1KG",
-      "search_term": "chicken breast"
-    },
     {
       "name": "Woolworths Heart Smart Extra Lean Beef Mince 500g",
       "store": "Woolworths",
@@ -38,58 +20,13 @@
       "search_term": "pork mince"
     },
     {
-      "name": "Woolworths Lamb Midloins Chops 6 - 9 Pieces 650g - 1.1kg",
+      "name": "Woolworths Lamb Midloins Chops 3 - 6 Pieces 450g - 800g",
       "store": "Woolworths",
-      "price": 28.6,
-      "was_price": 37.4,
+      "price": 20.8,
+      "was_price": 27.2,
       "is_on_special": true,
       "cup_string": "$26.00 / 1KG",
       "search_term": "lamb chops"
-    },
-    {
-      "name": "Hans Middle Bacon Rashers From the Deli per 170g",
-      "store": "Woolworths",
-      "price": 19.0,
-      "was_price": 19.0,
-      "is_on_special": false,
-      "cup_string": "$19.00 / 1KG",
-      "search_term": "bacon"
-    },
-    {
-      "name": "Cavendish Bananas each",
-      "store": "Woolworths",
-      "price": 0.57,
-      "was_price": 0.57,
-      "is_on_special": false,
-      "cup_string": "$0.57 / 1EA",
-      "search_term": "bananas"
-    },
-    {
-      "name": "Fresh Pink Lady Apples each",
-      "store": "Woolworths",
-      "price": 1.31,
-      "was_price": 1.31,
-      "is_on_special": false,
-      "cup_string": "$1.31 / 1EA",
-      "search_term": "apples"
-    },
-    {
-      "name": "Simply Delish Traditional Guacamole 180g",
-      "store": "Woolworths",
-      "price": 5.5,
-      "was_price": 5.5,
-      "is_on_special": false,
-      "cup_string": "$3.06 / 100G",
-      "search_term": "avocado"
-    },
-    {
-      "name": "Grove Juice Orange Pulp Free 1.5L",
-      "store": "Woolworths",
-      "price": 7.95,
-      "was_price": 7.95,
-      "is_on_special": false,
-      "cup_string": "$5.30 / 1L",
-      "search_term": "oranges"
     },
     {
       "name": "Fresh Broccoli each",
@@ -103,37 +40,19 @@
     {
       "name": "Woolworths Australian Grown Carrots 1kg",
       "store": "Woolworths",
-      "price": 2.5,
-      "was_price": 2.5,
+      "price": 2.0,
+      "was_price": 2.0,
       "is_on_special": false,
-      "cup_string": "$2.50 / 1KG",
+      "cup_string": "$2.00 / 1KG",
       "search_term": "carrots"
-    },
-    {
-      "name": "Pringles BBQ Stacked Potato Chips 134g",
-      "store": "Woolworths",
-      "price": 5.5,
-      "was_price": 5.5,
-      "is_on_special": false,
-      "cup_string": "$4.10 / 100G",
-      "search_term": "potatoes"
-    },
-    {
-      "name": "Gourmet Tomato each",
-      "store": "Woolworths",
-      "price": 0.98,
-      "was_price": 0.98,
-      "is_on_special": false,
-      "cup_string": "$0.98 / 1EA",
-      "search_term": "tomatoes"
     },
     {
       "name": "Onion Brown each",
       "store": "Woolworths",
-      "price": 0.45,
-      "was_price": 0.45,
+      "price": 0.6,
+      "was_price": 0.6,
       "is_on_special": false,
-      "cup_string": "$0.45 / 1EA",
+      "cup_string": "$0.60 / 1EA",
       "search_term": "onions"
     },
     {
@@ -182,15 +101,6 @@
       "search_term": "raisin bread"
     },
     {
-      "name": "Old El Paso Fajita Tortilla Wraps 10 pack",
-      "store": "Woolworths",
-      "price": 6.0,
-      "was_price": 6.0,
-      "is_on_special": false,
-      "cup_string": "$1.50 / 100G",
-      "search_term": "tortilla wraps"
-    },
-    {
       "name": "Woolworths Full Cream Milk 1L",
       "store": "Woolworths",
       "price": 1.75,
@@ -200,21 +110,12 @@
       "search_term": "full cream milk 1l"
     },
     {
-      "name": "Sunny Queen 12 Pack Extra Large Free Range Eggs 700g",
+      "name": "Flora Lactose Free Block Salted 250g",
       "store": "Woolworths",
-      "price": 9.15,
-      "was_price": 9.15,
+      "price": 2.9,
+      "was_price": 2.9,
       "is_on_special": false,
-      "cup_string": "$1.31 / 100G",
-      "search_term": "free range eggs"
-    },
-    {
-      "name": "Woolworths Salted Butter 500g",
-      "store": "Woolworths",
-      "price": 7.0,
-      "was_price": 7.0,
-      "is_on_special": false,
-      "cup_string": "$1.40 / 100G",
+      "cup_string": "$1.16 / 100G",
       "search_term": "butter"
     },
     {
@@ -236,21 +137,21 @@
       "search_term": "peanut butter"
     },
     {
-      "name": "Uncle Tobys Plus Protein Breakfast Cereal 620g",
+      "name": "Kellogg's Coco Pops Chex Breakfast Cereal 500g",
       "store": "Woolworths",
-      "price": 9.5,
-      "was_price": 9.5,
+      "price": 10.0,
+      "was_price": 10.0,
       "is_on_special": false,
-      "cup_string": "$1.53 / 100G",
+      "cup_string": "$2.00 / 100G",
       "search_term": "cereal"
     },
     {
-      "name": "Woolworths Cashew & Macadamia Roasted & Salted 400g",
+      "name": "Cadbury Milk Chocolate Covered Almonds 250g",
       "store": "Woolworths",
-      "price": 12.0,
-      "was_price": 12.0,
-      "is_on_special": false,
-      "cup_string": "$30.00 / 1KG",
+      "price": 6.5,
+      "was_price": 10.0,
+      "is_on_special": true,
+      "cup_string": "$2.60 / 100G",
       "search_term": "nuts"
     },
     {
